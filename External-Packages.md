@@ -1,0 +1,2 @@
+This page will go over the different packages used to run GUBER, mainly used to add useful functionalities that improve the user's experience. 
+*Note: Most packages will require npm (node package manager)
