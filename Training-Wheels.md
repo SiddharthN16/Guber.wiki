@@ -1,0 +1,1 @@
+As the title suggests, this page will act as a user's training wheels, walking them through how they can use GUBER.
