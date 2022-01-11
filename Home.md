@@ -1,1 +1,1 @@
-Welcome to the GUBER wiki!
+[Official Website Link:](https://guber.pages.dev/)
