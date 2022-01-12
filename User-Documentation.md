@@ -16,9 +16,6 @@ Firebase Authentication provides backend services, easy-to-use SDKs, and ready-m
 <br/>
 <br/>
 <br/>
-<br/>
-<br/>
-<br/>
 <img src="https://cdn.discordapp.com/attachments/885601497134534696/930827810988253224/guber.pages.dev_loginiPhone_6_7_8_Plus_1.png" alt="drawing" width="250" align="left"/>
 Users can use the manual sign-up option as well. This is also linked with our firebase and all manual signups will be authenticated through our firebase database and not special Google Authentication measures. Once the user has entered an email address and a secure six-character password, they can press the signup button and they will automatically be redirected to the volunteer dashboard.
 
