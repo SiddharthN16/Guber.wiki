@@ -2,7 +2,7 @@ This section will aim to reflect on goals and plans set during the planning phas
 
 # Objectives
 This aims to reflect on the objectives set in the Software Scope Document.
-## Create a **0$** web app to help cleanup our community
+## Create a **$0** web app to help cleanup our community
 ### Original Plan:
 "Create a web app to help cleanup our community, and host it for $0, and try to finish all the key components by the deadline"
 ### Outcome:
