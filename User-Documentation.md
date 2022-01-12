@@ -49,6 +49,14 @@ Events are stored on the database by the address, that way not more than clean u
 <br/>
 <br/>
 <br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
 
 ## 1.5 - Garbage Pickup Dropbox
 <img src="https://cdn.discordapp.com/attachments/885601497134534696/930832004885413948/unknown.png" alt="drawing" width="900" align="left" />
