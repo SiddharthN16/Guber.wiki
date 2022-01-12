@@ -33,8 +33,6 @@ Users can use the manual sign-up option as well. This is also linked with our fi
 <br/>
 <br/>
 <br/>
-<br/>
-<br/>
 
 ## 1.4 - Volunteer Dashboard
 <p align="left">
