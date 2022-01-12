@@ -25,7 +25,7 @@ Paired with that we created a sample hours document, referencing the overall lay
 ### Original Plan:
 "Perform quality assurance checks upon the development of every new key feature, ensuring functionality and progressive flow of the web app, and offer a seamless user experience to the end user."
 ### Outcome:
-Through outsourcing testing different features of the application to different students across John Fraser or even the community, we were able to get accurate feedback on how an actual user would react to certain visual or functional features through a [a feedback form](https://forms.gle/A6ew96GvPqZ42drH9) that was also passed around.<br/>
+Through outsourcing testing different features of the application to different students across John Fraser online, we were able to get accurate feedback on how an actual user would react to certain visual or functional features through a [a feedback form](https://forms.gle/A6ew96GvPqZ42drH9) that was also passed around. Where these features were actively considered and implemented actively over the process of receiving feedback.<br/>
 Aside from that, by splitting up the tasks among us, we were able to do more tests to each feature on its own, such that we were able to work on a given feature until it reached a certain quality level that it was merged with the rest of the code. After testing them separately, we also tested their functionalities working together and debugged any issues that were raised.
 # Deliverables
 ## Proof of volunteering document
@@ -35,9 +35,26 @@ We were able to finish the web app by the deadline and [host it on cloudflare](h
 It was also completed with a minimalistic and coherent design pallet in mind, which was often appreciated by the testers through the testing phases. These designs where often sketched on figma first, before being implemented (using css) and then adapted as we saw fit during development processes.<br />
 Aside from that, we initially set out to use Django or Flask (to mainly use python), but upon reflecting on the initial research and initial designs / implementations of the login, sign up and landing pages, we decided as a team switching to React Js would be our best option. As it allowed us to develop an overall better looking front-end, and gave us access to more current packages to use services we set out to use.
 ## Quality check reports
+Given local testing and outsourced testing, we were able to form reports highlighting what was good about the website, and what needed to change / fixing. Going through this process, we had a better understanding of the limitations of some of the packages we were using, such as the firebase storage, and allowed us to improve some aspects and even make them more efficient. For example, we had two buttons on the report pages, one to upload the image and one to submit the information to the database, as there would often be a delay between when the image is uploaded to when it can be read to retrieve a link to the image in our storage. Using the testing, we were encouraged to make it one button instead for the sake of user experience, where it would wait for the image to be uploaded, then wait 1.2 seconds (tested to be best time out delay) before retrieving link to the image from storage to upload to the database.<br/>
+Aside from that, as we went on, we tested the limits of our storage system to better understand it, and formed an important understanding of firebase's 1GB storage limit, which stood for 1GB of uploads per day which resets every day (at 12:00 AM Pacfic Time).<br/>
+Example of quality report (for outsourced testing):
+![Feedback Report](https://media.discordapp.net/attachments/885601497134534696/930848713641951293/unknown.png)
 ## Design mock-ups/drafts of the web app UI
+Working on the web app's UI we were able to use the Figma online tool to create mock ups and design drafts, along with using the photopea and coolors online tools which allowed us to formulate a design pallet and create our personalized logo with different designs.
+![Colour Pallet](https://cdn.discordapp.com/attachments/885601497134534696/930849603329359892/unknown.png)
+![Logo mock ups](https://media.discordapp.net/attachments/885601497134534696/930849913053544448/unknown.png)
+![Logo Mock up (emphasize Uber)](https://media.discordapp.net/attachments/885601497134534696/930850072122507354/unknown.png)
+![Logo Mock up (emphasize Uber orange)](https://media.discordapp.net/attachments/885601497134534696/930850225793429524/unknown.png)
+![Logo Mock up ](https://media.discordapp.net/attachments/885601497134534696/930850375119032400/unknown.png)
+![Logo Mock up orange](https://media.discordapp.net/attachments/885601497134534696/930850498100219984/unknown.png)
+![Logo mock up no arrow](https://media.discordapp.net/attachments/885601497134534696/930850618162172015/unknown.png)
+![Stand alone logo](https://cdn.discordapp.com/attachments/885601497134534696/930850780615933982/unknown.png)
+![Figma](https://media.discordapp.net/attachments/885601497134534696/930851185324326922/unknown.png?width=1334&height=672)
 # Assumptions
 ## Coherent functionality
+Through user testing, unit tests, and post merge testing, we were able to ensure that the code ran smoothly when combined, and allowed for ease of access as navigation. This paid off, as scrolling around and going from one place to another was something users enjoyed during the testing. Therefore, we were able to fulfil this assumption as we worked on the project.
 ## Access to cloud storage services (database, storage, etc.)
+Using firebase we were able to access cloud storage services, and even used google maps services free of charge (within the budget) by only using free to use resources.
 ## Hosting the website
+By testing out different deployment methods to have our website online by the submission date, we settled for cloudflare, and were able to deploy our website on [guber.pages.dev](https://guber.pages.dev/), where it updates based on commits done to the main branch on this repository.
 
