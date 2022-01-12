@@ -1,4 +1,4 @@
-# Home
+# [Home](https://github.com/SiddharthN16/Guber/wiki)
 * [Official Website Link](https://guber.pages.dev/)
 
 # User Documentation
