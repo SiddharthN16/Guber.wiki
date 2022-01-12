@@ -44,6 +44,8 @@ Users will be redirected to the volunteer dashboard whenever they sign up or sig
 Once “Attend” is clicked, a popup will occur on the screen confirming the user’s availability and willingness to participate in the cleanup for this location. Users can either close to returning to the previous page or, they can click “Let’s Clean” to confirm their participation.
 
 <br/>
+<br/>
+<br/>
 <img src="https://media.discordapp.net/attachments/885601497134534696/930895071627345970/unknown.png" alt="drawing" width="300" align="left" />
 Events are stored on the database by the address, that way not more than clean up can exist at the same address. This is done such that if a new report comes in while another is still up, the old one would be overridden instead of duplicated.
 <br/>
