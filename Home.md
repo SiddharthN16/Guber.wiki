@@ -10,11 +10,11 @@ Final Project for the ICS4U0 Course developed by <strong>Siddharth Nema, Mostafa
 <hr/>
 
 [![Guber Walkthrough](https://cdn.discordapp.com/attachments/885601497134534696/930857205773787186/unknown.png)](https://www.youtube.com/watch?v=0A_8xlwrT0Q "Guber Walkthrough")
-<h2 text-align="center">
-
-(Click Image For Guber Walkthrough [Video](https://www.youtube.com/watch?v=0A_8xlwrT0Q))
-
-</h2>
+<hr>
+<h1 align="center"> 
+<a href="https://guber.pages.dev/" > Official Website Link</a>
+</h1>
+<hr/>
 </p>
 
 
