@@ -29,7 +29,11 @@ Through outsourcing testing different features of the application to different s
 Aside from that, by splitting up the tasks among us, we were able to do more tests to each feature on its own, such that we were able to work on a given feature until it reached a certain quality level that it was merged with the rest of the code. After testing them separately, we also tested their functionalities working together and debugged any issues that were raised.
 # Deliverables
 ## Proof of volunteering document
-## Finished webapp
+We created a sample [proof of volunteering document](https://cdn.discordapp.com/attachments/885601497134534696/930828816069328966/Sample_Hours_Docuement.pdf) that is awarded by an admin after verifying the image proof a user submits after attending an event, with an admin being one of us. 
+## Finished web app
+We were able to finish the web app by the deadline and [host it on cloudflare](https://guber.pages.dev/), where it actively gets updated as we commit to the main branch on this git repository. It was completed with login, signup features (with and without google accounts using firebase authentication), a landing page, reporting page and volunteer dashboard, all of which paired with routing to allow for simple navigation through the pages.<br/>
+It was also completed with a minimalistic and coherent design pallet in mind, which was often appreciated by the testers through the testing phases. These designs where often sketched on figma first, before being implemented (using css) and then adapted as we saw fit during development processes.<br />
+Aside from that, we initially set out to use Django or Flask (to mainly use python), but upon reflecting on the initial research and initial designs / implementations of the login, sign up and landing pages, we decided as a team switching to React Js would be our best option. As it allowed us to develop an overall better looking front-end, and gave us access to more current packages to use services we set out to use.
 ## Quality check reports
 ## Design mock-ups/drafts of the web app UI
 # Assumptions
