@@ -55,12 +55,6 @@ Once users confirm they want to help clean a particular location, they will be b
 <br/>
 <br/>
 <br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
 Once users select the image of the trash they collected, they must press submit and wait for the web app to confirm that the upload was done. Once the upload is done, users are taken back to the volunteer dashboard. Meanwhile, the Guber moderators will manually review the submitted image for cleanup approval.
 
 ## 1.6 - Start a Garbage Pickup Event
