@@ -1,17 +1,37 @@
 This section will aim to reflect on goals and plans set during the planning phase of the project, discussing how we tackled our objectives, deliverables, assumptions and wish list.
 
 # Objectives
+This aims to reflect on the objectives set in the Software Scope Document.
 ## Create a **0$** web app to help cleanup our community
+### Original Plan:
+"Create a web app to help cleanup our community, and host it for $0, and try to finish all the key components by the deadline"
+### Outcome:
+We were able to create a functional web app, completed with styling, connection to a database, login features, the ability to report garbage and attain volunteering hours by submitting a proof of volunteering.<br/>
+This was all done without having to pay any fee for hosting or storage, but it did come with limitations we addressed before, mainly lack of access to storage. Since we are using the firebase database and storage services, we are limited to 1GB of uploads a day (for storage), which should effectively withstand the daily usage of the webapp at a normal rate.<br/>
+Moreover, we used ReactJs paired with a few packages that allowed us access to crucial APIs (which allowed access to: Firebase, Google Maps, Google Auth, Reverse Geolocation [by google], etc.)
 ## Store data regarding volunteers and clean up events
+### Original Plan:
+"Store data regarding volunteers and clean up events, to keep track of the different volunteers and the clean up events they attend in this area. Being able to store and use this information on the web, integrating it with the webapp by the deadline."
+### Outcome:
+Using the firebase real time database and storage services, and interacting with these resources through the firebase package allowed us to store such data, including volunteer accounts, and clean up events (including: the name of the park, location based on the latitude and longitude of the location geographically, estimate number of volunteers needed, link to image of the location).
 ## Provide volunteers with corresponding volunteering hours
+### Original Plan:
+"Provide volunteers with corresponding volunteering hours, as the web app provides them with clean up opportunities in their area."
+### Outcome:
+By attending events and posting the proof of attending on the web app, under the volunteer dashboard, admins are able to verify that a volunteer did in fact help with a posted report. This allows them to award the volunteers their hours based on the size of the location and the volunteers estimate listing made on an event. <br/>
+Paired with that we created a sample hours document, referencing the overall layout of the documents that would be sent to volunteers through their emails (ones used to sign up).
+![Volunteer Proof of Hours](https://media.discordapp.net/attachments/885601497134534696/930834977556406292/unknown.png?width=690&height=671)
 ## Perform quality assurance checks
-<br />
+### Original Plan:
+"Perform quality assurance checks upon the development of every new key feature, ensuring functionality and progressive flow of the web app, and offer a seamless user experience to the end user."
+### Outcome:
+Through outsourcing testing different features of the application to different students across John Fraser or even the community, we were able to get accurate feedback on how an actual user would react to certain visual or functional features through a [a feedback form](https://forms.gle/A6ew96GvPqZ42drH9) that was also passed around.<br/>
+Aside from that, by splitting up the tasks among us, we were able to do more tests to each feature on its own, such that we were able to work on a given feature until it reached a certain quality level that it was merged with the rest of the code. After testing them separately, we also tested their functionalities working together and debugged any issues that were raised.
 # Deliverables
 ## Proof of volunteering document
 ## Finished webapp
 ## Quality check reports
 ## Design mock-ups/drafts of the web app UI
-<br />
 # Assumptions
 ## Coherent functionality
 ## Access to cloud storage services (database, storage, etc.)
