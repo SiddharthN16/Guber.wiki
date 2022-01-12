@@ -5,7 +5,12 @@
 <a href="https://guber.pages.dev/" > Official Website Link</a>
 </h1>
 
-[![Walkthrough](https://www.youtube.com/watch?v=0A_8xlwrT0Q/0.jpg)](https://www.youtube.com/watch?v=0A_8xlwrT0Q)
+[![Guber Walkthrough](https://cdn.discordapp.com/attachments/885601497134534696/930857205773787186/unknown.png)](https://www.youtube.com/watch?v=0A_8xlwrT0Q "Guber Walkthrough")
+<p align="center">
+
+(Click Image For Guber Walkthrough [Video](https://www.youtube.com/watch?v=0A_8xlwrT0Q))
+
+</p>
 </p>
 
 
