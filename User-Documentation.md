@@ -70,9 +70,6 @@ If a user wants to start a garbage pickup event due to a large concentration of 
 <br/>
 <br/>
 <br/>
-<br/>
-<br/>
-<br/>
 <img src="https://cdn.discordapp.com/attachments/885601497134534696/930834097994084432/unknown.png" alt="drawing" width="400" align="left" />
 The first thing the web app will do if the user’s device has restrictions is asked permission to access the user’s current location. To pinpoint the location of the garbage/waste, the user can click or tap the vicinity of where they currently are. The web app will pinpoint that location for future volunteer dashboard display. Users can also select a satellite view to pick a more accurate location of where exactly the garbage is located.
 
