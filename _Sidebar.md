@@ -17,7 +17,7 @@
 * [Splitting Up Tasks](https://github.com/SiddharthN16/Guber/wiki/Development-Process#splitting-up-tasks)
 * [Work Breakdown Structure Reflection](https://github.com/SiddharthN16/Guber/wiki/Development-Process#reflecting-on-work-breakdown-structure)
 
-# Reflecting on Plans
+# 🪞Reflecting on Plans
 * [Objectives](https://github.com/SiddharthN16/Guber/wiki/Reflecting-on-Plans#objectives)
 * [Deliverables](https://github.com/SiddharthN16/Guber/wiki/Reflecting-on-Plans#deliverables)
 * [Assumptions](https://github.com/SiddharthN16/Guber/wiki/Reflecting-on-Plans#assumptions)
