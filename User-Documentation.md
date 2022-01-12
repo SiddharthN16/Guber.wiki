@@ -79,7 +79,6 @@ The first thing the web app will do if the user’s device has restrictions is a
 <br/>
 <br/>
 <br/>
-<br/>
 <img src="https://cdn.discordapp.com/attachments/885601497134534696/930834739353514065/unknown.png" alt="drawing" width="400" align="left" />
 After the user scrolls down or views the next portion of the form, depending on the length of the screen, they will arrive at this. To verify that there is trash at a certain location, an image will need to be provided from the user’s end. The user will be asked to upload an image, similar to the proof of trash users need to upload when they volunteered. Once the user has uploaded an image, they must then fill out the two fields below. Firstly, the garbage pickup event must be given a park name. Even if the location is not an actual park, the user must give a name that would identify the location through a tool like Google Maps.
 
