@@ -41,15 +41,15 @@ Example of quality report (for outsourced testing):
 ![Feedback Report](https://media.discordapp.net/attachments/885601497134534696/930848713641951293/unknown.png)
 ## Design mock-ups/drafts of the web app UI
 Working on the web app's UI we were able to use the Figma online tool to create mock ups and design drafts, along with using the photopea and coolors online tools which allowed us to formulate a design pallet and create our personalized logo with different designs.
-![Colour Pallet](https://cdn.discordapp.com/attachments/885601497134534696/930849603329359892/unknown.png?width=392px)
-![Logo mock ups](https://media.discordapp.net/attachments/885601497134534696/930849913053544448/unknown.png)
-![Logo Mock up (emphasize Uber)](https://media.discordapp.net/attachments/885601497134534696/930850072122507354/unknown.png)
-![Logo Mock up (emphasize Uber orange)](https://media.discordapp.net/attachments/885601497134534696/930850225793429524/unknown.png)
-![Logo Mock up ](https://media.discordapp.net/attachments/885601497134534696/930850375119032400/unknown.png)
-![Logo Mock up orange](https://media.discordapp.net/attachments/885601497134534696/930850498100219984/unknown.png)
-![Logo mock up no arrow](https://media.discordapp.net/attachments/885601497134534696/930850618162172015/unknown.png)
-![Stand alone logo](https://cdn.discordapp.com/attachments/885601497134534696/930850780615933982/unknown.png)
-![Figma](https://media.discordapp.net/attachments/885601497134534696/930851185324326922/unknown.png?width=1334&height=672)
+<br/><img src = "https://cdn.discordapp.com/attachments/885601497134534696/930849603329359892/unknown.png" width = "500px"/>
+<br/><img src = "https://media.discordapp.net/attachments/885601497134534696/930849913053544448/unknown.png" width = "500px"/>
+<br/><img src = "https://media.discordapp.net/attachments/885601497134534696/930850225793429524/unknown.png" width = "500px"/>
+<br/><img src = "https://media.discordapp.net/attachments/885601497134534696/930850072122507354/unknown.png" width = "500px"/>
+<br/><img src = "https://media.discordapp.net/attachments/885601497134534696/930850375119032400/unknown.png" width = "500px"/>
+<br/><img src = "https://media.discordapp.net/attachments/885601497134534696/930850498100219984/unknown.png" width = "500px"/>
+<br/><img src = "https://media.discordapp.net/attachments/885601497134534696/930850618162172015/unknown.png" width = "500px"/>
+<br/><img src = "https://cdn.discordapp.com/attachments/885601497134534696/930850780615933982/unknown.png" width = "500px"/>
+<br/><img src = "https://media.discordapp.net/attachments/885601497134534696/930851185324326922/unknown.png" width = "500px">
 # Assumptions
 ## Coherent functionality
 Through user testing, unit tests, and post merge testing, we were able to ensure that the code ran smoothly when combined, and allowed for ease of access as navigation. This paid off, as scrolling around and going from one place to another was something users enjoyed during the testing. Therefore, we were able to fulfil this assumption as we worked on the project.
