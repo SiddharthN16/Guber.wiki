@@ -1,5 +1,6 @@
 # 🏠[Home](https://github.com/SiddharthN16/Guber/wiki)
 * [Official Website Link](https://guber.pages.dev/)
+* [Walkthrough Video](https://www.youtube.com/watch?v=0A_8xlwrT0Q)
 
 # 📄[User Documentation](https://github.com/SiddharthN16/Guber/wiki/User-Documentation)
 * [1.1 - Installation](https://github.com/SiddharthN16/Guber/wiki/User-Documentation#11---installation)
