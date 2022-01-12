@@ -45,7 +45,6 @@ Once “Attend” is clicked, a popup will occur on the screen confirming the us
 
 <br/>
 <br/>
-<br/>
 
 ## 1.5 - Garbage Pickup Dropbox
 <img src="https://cdn.discordapp.com/attachments/885601497134534696/930832004885413948/unknown.png" alt="drawing" width="900" align="left" />
